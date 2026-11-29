@@ -1,0 +1,14 @@
+{
+  "store_ids": ["CA_1", "TX_1"],
+  "scope": "two_stores_all_departments",
+  "aggregation": "weekly units by M5 store and department",
+  "forecast_horizon_weeks": 4,
+  "rolling_backtest_origins": 6,
+  "rolling_backtest_stride_weeks": 4,
+  "final_holdout_weeks": 4,
+  "models": ["Naive", "Moving_Average_4", "Seasonal_Naive_52", "Ridge", "Random_Forest"],
+  "inventory_quantiles": [0.5, 0.75, 0.9],
+  "underage_to_overage_cost_scenarios": [1, 2, 5],
+  "random_forest_trees": 30,
+  "random_seed": 42
+}
