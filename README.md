@@ -4,6 +4,10 @@
 
 This version analyses **CA_1 and TX_1** (two stores from different states) across all available departments. It uses the M5 daily unit-sales data, aggregates it into retail weeks, compares forecasting baselines and machine-learning models, and evaluates calibrated four-week stock-coverage buffers.
 
+## Here is the video explanation of the project 
+https://www.youtube.com/watch?v=uZuIEl57f3Q
+
+
 ## 1. Dataset status and placement
 
 The project expects these three files in `data/raw/`:
